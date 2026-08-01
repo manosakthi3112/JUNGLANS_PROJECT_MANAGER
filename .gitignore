@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+dist-app/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+*.log
